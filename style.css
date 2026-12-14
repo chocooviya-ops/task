@@ -1,0 +1,273 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(167, 248, 221);
+    border-radius: 10px;
+    padding: 20px;
+    }
+a{
+    padding: 20px;
+text-decoration: none;
+}
+button{
+    border: 5px;
+    border-radius: 5px;
+    background-color: rgb(6, 6, 114);
+    color:white;
+    padding: 2px;
+    margin-right: 15px;
+}
+ button{
+    margin-right: 100px;
+}
+h1{
+    margin-left: 10px;
+}
+img{
+    width:100%;
+    height:500px;
+    border-radius: 10px; 
+    padding-top: 8px;
+}
+.text{
+    position: absolute;
+    top: 150px;
+    margin-left: 50px;
+    font-size: 30px;
+}
+.city button{
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: medium;
+    background-color: blue;
+}
+button:hover{
+    background-color:white ;
+    color: black;
+}
+.distiny{
+    font-size: 25px;
+    padding-top: 20px;
+}
+.photo img{
+    width: 350px;
+    height: 150px;
+    border-radius: 10px;
+    margin-left: 30px;
+}
+.lake img{
+    width: 335px;
+    height: 150px;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+.river img{
+    width: 340px;
+    height: 150px;
+    border-radius: 10px;
+    /* margin-left: 50px; */
+}
+.water img{
+    width: 330px;
+    height: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.picture{
+    display: flex;
+    /* margin-left: 5px; */
+    padding-top: 40px;
+    
+}
+.dino{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    padding-top: 20px;
+    font-size: large;
+
+}
+.dino h1{
+    font-size: large;
+    text-align: center;
+    }
+    
+    .ticket img{
+        margin-left: 1350px;
+        width: 200px;
+        height:250px ;
+}
+
+    .photo{
+        margin-right: 40px;
+        margin-left: 35px; 
+    }
+    .lake{
+        margin-right: 10px;
+         /* margin-left: 10px; */
+    }
+    .river{
+        margin-right: 20px;
+         margin-left: 20px;
+    }
+    .water{
+        margin-right: 30px;
+         margin-left: 20px;
+    }
+    .navigate :hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+    .book img{
+        width: 850px;
+        margin-left:  700px;
+        height: 50vh;
+        border-radius: 10px 10px 10px 10px;
+        transform: translateY(-250px);
+        padding-top: 20px;
+        /* padding-bottom: 50px; */
+        }
+    .give{
+        margin-left: 30px;
+        padding: 10px;
+        font-size: 25px;
+        padding-top: 20px;
+    }
+    .ticket{
+        background-color:whitesmoke;
+        height:60vh;
+        margin-top: 50px;
+    }
+    .give button{
+        font-size: large;
+        background-color: aqua;
+        color: black;
+        padding-right: 30px;
+        padding-left: 30px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-size: medium;
+        margin-top: 50px;
+}
+p{
+    padding-top: 40px;
+    padding-left: 6px;
+}
+    button:hover{
+    background-color:white ;
+    color: black;
+    }
+.animal{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.lizard{
+    background-color: aquamarine;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    margin: auto;
+}
+.animal{
+    padding-top: 30px;
+}
+.want{
+    padding-top: 15px;
+    text-align: center;
+}
+.person img{
+    width:100px;
+    height: 100px;
+    border-radius:100%;
+    padding: 40px;
+    padding-left: 70px;
+}
+.person{
+    display: flex;  
+     padding-top: 30px;
+}
+
+.b{
+    padding-left: 20px;
+    padding-top: 40px;
+}
+.a img{ 
+    border-radius: 50%;
+object-fit: cover;
+
+}
+.questions{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;margin-left: 500px;
+    font-size: x-large;
+    margin-left: 250px;
+}
+.questions select{
+    width: 600px;
+    padding: 15px;
+    border-bottom: 1px solid lightgray;
+    font-size: 16px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    padding-top: 2px;
+    font-size: larger;
+    background-color: rgb(8, 8, 94);
+    color: white;
+    border-radius: 10px;
+    margin-top: 50px;
+    /* margin-bottom: 90px; */
+    padding-bottom: 100px;
+    height: 60px;
+    text-align: center;
+    }
+    .time{
+        padding-top: 50px;
+        font-size: larger;
+    }
+.carrot{
+    margin-left: 10px;
+    padding-top: 60px;
+}
+.pencil{
+    background-color: whitesmoke;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 600px;
+}
+.vegtable{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    font-size: small;
+    text-align: center;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.place{
+    text-align: center;
+}
+.pen{
+    padding-top: 25px;
+    font-size: xx-large;
+}
+.but button{
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: medium;
+    background-color: blue;
+}
