@@ -10,13 +10,18 @@ a{
     padding: 20px;
 text-decoration: none;
 }
-button{
+.but button{
+
     border: 5px;
     border-radius: 5px;
     background-color: rgb(6, 6, 114);
-    color:white;
+    color:wheat;
     padding: 2px;
     margin-right: 15px;
+}
+.but button:hover{
+    background-color:white ;
+    color: black;
 }
  button{
     margin-right: 100px;
@@ -29,7 +34,41 @@ img{
     height:500px;
     border-radius: 10px; 
     padding-top: 8px;
+    top: 15px;
 }
+.eraser{
+    overflow: hidden;
+}
+.t1{
+    display: flex;
+    justify-content: end; 
+}
+.t2 button{
+    border: 5px;
+    border-radius: 5px;
+    background-color:silver;
+    color:black;
+    padding: 10px;
+    margin-right: 15px;
+    margin-top: 4px;
+}
+
+.Annoncement p{
+    font-family: sans-serif;
+    padding:0px;
+    animation:Annoncement 20s linear infinite ;
+    white-space: nowrap;
+    padding-top: 15px;
+}
+@keyframes Annoncement{
+    from {
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateX(100%);
+    }
+}
+
 .text{
     position: absolute;
     top: 150px;
@@ -44,7 +83,7 @@ img{
     font-size: medium;
     background-color: blue;
 }
-button:hover{
+.city button:hover{
     background-color:white ;
     color: black;
 }
@@ -270,4 +309,19 @@ object-fit: cover;
     padding-bottom: 10px;
     font-size: medium;
     background-color: blue;
+}
+.personal{
+    display: flex;
+    font-size: x-large;
+    justify-content: space-around;
+    padding-top: 20px;
+}
+.personal button{
+    background-color: rgb(19, 19, 230);
+    padding: 10px;
+}
+.tagss{
+    padding-top: 10px;
+    font-size:large;
+    text-align: center;
 }
